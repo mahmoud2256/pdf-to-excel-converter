@@ -1,3 +1,4 @@
+from pathlib import Path
 import io
 import re
 import pdfplumber
